@@ -1,0 +1,72 @@
+:root {
+    --bg: #fff;
+    --text: #222;
+    --border: #ddd;
+    --primary: #AA3724;
+    --accent: #C9902B;
+    --radius: 10px;
+}
+
+body {
+    font-family: Arial;
+    background: var(--bg);
+    margin: 0;
+    color: var(--text);
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+h1 {
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    color: white;
+    padding: 15px;
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: var(--radius);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type=text] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+button,
+a.btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+button:hover,
+a.btn:hover {
+    background: var(--accent);
+}
+
+pre {
+    background: #111;
+    color: #0f0;
+    padding: 15px;
+    border-radius: var(--radius);
+}
